@@ -3,13 +3,13 @@
 # 🤖 Agent Readiness Discovery (`agent-readiness-discovery`)
 
 [![Lunar Paradox](https://img.shields.io/badge/Organization-Lunar_Paradox-0a0e1a?style=for-the-badge&logo=probot&logoColor=d7b886)](https://lunarparadox.com)
-[![Live Interactive Sandbox](https://img.shields.io/badge/Live_Sandbox-Interactive_Auditor-06b6d4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nff747.github.io/agent-readiness-skill/)
+[![Live Interactive Sandbox](https://img.shields.io/badge/Live_Sandbox-Interactive_Auditor-06b6d4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://n1khy.github.io/agent-readiness-skill/)
 ### An open `agentskills.io` standard skill to make any website or API 100% AI-agent ready.
 
 [![Agent Skills](https://img.shields.io/badge/Agent_Skills-v0.2.0-06b6d4?style=for-the-badge&logo=probot&logoColor=white)](https://schemas.agentskills.io/discovery/0.2.0/schema.json)
 [![isitagentready](https://img.shields.io/badge/isitagentready.com-100%25_PASS-10b981?style=for-the-badge&logo=checkmarx&logoColor=white)](https://isitagentready.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=for-the-badge)](LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/nff747/agent-readiness-skill?style=for-the-badge&color=8b5cf6)](https://github.com/nff747/agent-readiness-skill/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/n1khy/agent-readiness-skill?style=for-the-badge&color=8b5cf6)](https://github.com/n1khy/agent-readiness-skill/stargazers)
 
 <p align="center">
   <b>Teach Claude Code, Cursor, Copilot, Codex, and Gemini CLI how to pass all 18 machine-readable discovery, authentication, bot verification, and agentic commerce standards in minutes.</b>
@@ -23,7 +23,7 @@
 See  audit a production Next.js / Cloudflare site and patch all failing specs in real time:
 
 ```text
-$ npx skills add nff747/agent-readiness-skill
+$ npx skills add n1khy/agent-readiness-skill
 ✔ Added agent-readiness-discovery to .claude/skills/ (v0.2.0)
 
 $ claude
@@ -67,25 +67,25 @@ Instead of reading RFC 9727, RFC 9728, A2A, MCP SEP-1649, WebMCP, DNS-AID, Web B
 
 ### With GitHub CLI
 ```bash
-gh skill install nff747/agent-readiness-skill agent-readiness-discovery
+gh skill install n1khy/agent-readiness-skill agent-readiness-discovery
 ```
 
 ### With `npx skills`
 ```bash
-npx skills add nff747/agent-readiness-skill
+npx skills add n1khy/agent-readiness-skill
 ```
 
 ### Manual Install for Claude Code or Cursor
 ```bash
 # For Claude Code (.claude/skills)
-git clone https://github.com/nff747/agent-readiness-skill.git /tmp/ars && \
+git clone https://github.com/n1khy/agent-readiness-skill.git /tmp/ars && \
   mkdir -p .claude/skills && \
   cp -r /tmp/ars/skills/agent-readiness-discovery .claude/skills/ && \
   rm -rf /tmp/ars
 
 # For Cursor (.cursor/skills)
 mkdir -p .cursor/skills && \
-  git clone https://github.com/nff747/agent-readiness-skill.git /tmp/ars && \
+  git clone https://github.com/n1khy/agent-readiness-skill.git /tmp/ars && \
   cp -r /tmp/ars/skills/agent-readiness-discovery .cursor/skills/ && \
   rm -rf /tmp/ars
 ```
@@ -169,8 +169,8 @@ Contributions and updates to track evolving specifications are welcome! Please o
 
 ## 📄 License
 
-[MIT](LICENSE) © 2026 [nff747](https://github.com/nff747)
+[MIT](LICENSE) © 2026 [n1khy](https://github.com/n1khy)
 
 ---
 
-*A component of the [Lunar Paradox](https://lunarparadox.com) applied systems & graphics laboratory. Engineered by nff747.*
+*A component of the [Lunar Paradox](https://lunarparadox.com) applied systems & graphics laboratory. Engineered by n1khy.*

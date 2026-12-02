@@ -2,7 +2,7 @@
 # ==============================================================================
 # Agent Readiness Local Auditor & Pre-Flight Verification Tool
 # Audits any domain against all 18 AI agent discovery, auth, and commerce specs.
-# Author: nff747 <nff747@users.noreply.github.com>
+# Author: n1khy <n1khy@users.noreply.github.com>
 # License: MIT
 # ==============================================================================
 
